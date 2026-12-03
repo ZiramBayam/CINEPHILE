@@ -1,18 +1,18 @@
 # CINEPHILE
 
-CINEPHILE adalah katalog film berbasis TMDB. Jelajahi film yang sedang tren, tayang, atau berperingkat tinggi. Gunakan pencarian dan filter genre untuk menemukan film, lalu simpan pilihan ke Favorit.
+CINEPHILE is a movie catalog powered by TMDB. Browse trending, now-playing, and top-rated movies, search or filter by genre, and save movies to Favorites.
 
-[Demo CINEPHILE](https://cinephile-red.vercel.app/)
+[Try CINEPHILE](https://cinephile-red.vercel.app/)
 
-## Menjalankan lokal
+## Run locally
 
-Butuh Node.js 20.9 atau lebih baru dan kunci API TMDB. Tambahkan `TMDB_API_KEY` ke `.env.local` di direktori root, lalu jalankan:
+Use Node.js 20.9 or newer and a TMDB API key. Add `TMDB_API_KEY` to `.env.local` in the repository root, then run:
 
 ```bash
 npm ci
 npm run dev
 ```
 
-Buka <http://localhost:3000>. Jalankan `npm run lint` untuk memeriksa kode atau `npm run build` untuk membuat build produksi.
+Open <http://localhost:3000>. Run `npm run lint` to check the code or `npm run build` to create a production build.
 
-Stack proyek ini mencakup Next.js App Router, React, TypeScript, dan Tailwind CSS.
+The app uses the Next.js App Router, React, TypeScript, and Tailwind CSS.
